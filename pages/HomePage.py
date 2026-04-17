@@ -6,7 +6,7 @@ class HomePage:
 
     def __init__(self, driver: WebDriver):
          self.driver = driver
-         self.__website_title = "Your Store"
+         self.__website_title = "your Store"
 
     def is_page_visible(self, wishedValue: str):
         current_website_title = self.driver.title

@@ -7,7 +7,7 @@ class CartPage():
     def __init__(self, driver: WebDriver):
          self.driver = driver
          #Locatorndu bouton add to car
-         self.btn_Checkout= "//*[contains(text(),'Checkout')]"
+         self.btn_Checkout= "//*[contains(text(),'checkout')]"
 
 #Méthode  pour cliquer  sur Add to Cart
     def click_btn_checkout(self):

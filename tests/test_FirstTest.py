@@ -57,7 +57,7 @@ class Test_FirstTest(BaseTest): # héritage
         checkoutPage.click_case_terms()
         checkoutPage.click_continue()
 
-        
+        assert False
 
 
 
